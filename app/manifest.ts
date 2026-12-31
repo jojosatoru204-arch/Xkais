@@ -1,0 +1,2 @@
+import type { MetadataRoute } from "next";
+export default function manifest(): MetadataRoute.Manifest { return { name: "XKAIS", short_name: "XKAIS", start_url: "/", display: "standalone", background_color: "#101216", theme_color: "#101216", icons: [{ src: "/icon.svg", sizes: "any", type: "image/svg+xml" }] }; }
